@@ -18,3 +18,4 @@ A collection of dashboards and resources for energy generation and forecasts in 
 - [Electricity Maps GB](https://app.electricitymaps.com/zone/GB/72h/hourly)
 - [Energy Stats UK](https://energy-stats.uk/)
 - [modo Energy](https://modo.energy/)
+- [GB Power Flow](https://timdaw37.github.io/gb-power-flow/)
